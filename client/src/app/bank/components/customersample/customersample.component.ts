@@ -1,8 +1,6 @@
 import { Component } from '@angular/core';
-import { FormBuilder, FormGroup, Validators } from '@angular/forms';
-import { Customer } from '../../types/Customer';
-import { of } from 'rxjs';
-
+import { CustomerTS } from '../../types/tstypes/Customerts';
+ 
 @Component({
   selector: 'app-customersample',
   standalone: true,
@@ -12,5 +10,13 @@ import { of } from 'rxjs';
 })
 export class CustomersampleComponent {
  
+  customer: CustomerTS = new CustomerTS(
+    "Ananya Kumar",
+    "ananya@example.com",
+    "ananya",
+    "DemoPass123",
+    "user",
+    "1"
+  );
+ 
 }
-
