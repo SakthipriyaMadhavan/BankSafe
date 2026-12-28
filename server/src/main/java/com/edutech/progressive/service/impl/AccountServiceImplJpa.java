@@ -1,14 +1,11 @@
 package com.edutech.progressive.service.impl;
-
 import com.edutech.progressive.entity.Accounts;
 import com.edutech.progressive.exception.AccountNotFoundException;
 import com.edutech.progressive.repository.AccountRepository;
 import com.edutech.progressive.repository.TransactionRepository;
 import com.edutech.progressive.service.AccountService;
-
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
-
 import javax.transaction.Transactional;
 import java.sql.SQLException;
 import java.util.Collections;

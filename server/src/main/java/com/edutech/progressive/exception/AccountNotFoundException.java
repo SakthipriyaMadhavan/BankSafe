@@ -1,5 +1,6 @@
 package com.edutech.progressive.exception;
 
+
 public class AccountNotFoundException extends RuntimeException {
 
     public AccountNotFoundException(String message) {

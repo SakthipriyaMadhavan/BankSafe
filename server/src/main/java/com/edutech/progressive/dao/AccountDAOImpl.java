@@ -3,6 +3,8 @@ import com.edutech.progressive.entity.Accounts;
 import java.sql.SQLException; 
 import java.util.ArrayList; 
 import java.util.List; 
+
+
 public class AccountDAOImpl implements AccountDAO {
     private List<Accounts> accountsList = new ArrayList<>();
     @Override

@@ -5,7 +5,6 @@ import java.util.List;
 import java.sql.SQLException;
 import com.edutech.progressive.dto.CustomerAccountInfo;
 import com.edutech.progressive.entity.Customers;
-
 public interface CustomerDAO {
     int addCustomer(Customers customers) throws SQLException;
     Customers getCustomerById(int customerId)throws SQLException;

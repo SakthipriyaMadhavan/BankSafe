@@ -1,5 +1,4 @@
 package com.edutech.progressive.dto;
-
 public class CustomerAccountInfo {
 
     private int customerId;

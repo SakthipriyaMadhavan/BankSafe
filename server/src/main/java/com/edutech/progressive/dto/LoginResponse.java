@@ -1,7 +1,6 @@
 package com.edutech.progressive.dto;
 
 import com.fasterxml.jackson.annotation.JsonProperty;
-
 public class LoginResponse {
 
     private String token;

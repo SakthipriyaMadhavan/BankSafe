@@ -7,8 +7,6 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 
-
-
 public class AccountServiceImpl  {
     private AccountDAO accountDAO;//data access obj for acc operations
 
