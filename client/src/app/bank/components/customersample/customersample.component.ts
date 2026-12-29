@@ -1,4 +1,7 @@
 import { Component } from '@angular/core';
+import { FormBuilder, FormGroup, Validators } from '@angular/forms';
+import { Customer } from '../../types/Customer';
+import { of } from 'rxjs';
 import { CustomerTS } from '../../types/tstypes/Customerts';
  
 @Component({
@@ -9,14 +12,24 @@ import { CustomerTS } from '../../types/tstypes/Customerts';
   styleUrls: ['./customersample.component.css']
 })
 export class CustomersampleComponent {
- 
   customer: CustomerTS = new CustomerTS(
-    "Ananya Kumar",
-    "ananya@example.com",
-    "ananya",
-    "DemoPass123",
+    "jhon",
+    "jhon@gmail.com",
+    "jhonuser",
+    "User",
     "user",
     "1"
   );
- 
+  message: string = '';
+  showEmail() {
+    this.message = 'Customer Email: ' + this.customer.email;
+  }
+  changeRole() {
+    this.customer.role = 'Admin';
+    this.message = 'Customer role changed to Admin';
+  }
+  clearCustomer() {
+    this.customer = new CustomerTS('', '', '', '', '', '');
+    this.message = 'Customer details cleared';
+  }
 }
