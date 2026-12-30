@@ -1,0 +1,28 @@
+<div class="container mt-4">
+ 
+    <h2>Customer Details</h2>
+ 
+    <div *ngFor="let customer of customers"
+         class="card shadow-sm mb-3">
+ 
+        <div class="card-body">
+ 
+            <p>Customer ID: {{ customer.customerId }}</p>
+ 
+            <p>Name: {{ customer.name | uppercase }}</p>
+ 
+            <p>Email: {{ customer.email | lowercase }}</p>
+ 
+            <p>Username: {{ (customer.username.split('_').join(' ') | titlecase).split(' ').join('_') }}</p>
+ 
+            <p>Role: {{ customer.role | uppercase }}</p>
+ 
+            <p>Customer Object:</p>
+ 
+            <pre>{{ compactJson(customer | json) }}</pre>
+ 
+        </div>
+ 
+    </div>
+ 
+</div>
